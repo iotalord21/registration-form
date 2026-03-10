@@ -1,0 +1,26 @@
+body{
+font-family: Arial;
+text-align:center;
+margin-top:50px;
+}
+
+input{
+display:block;
+margin:10px auto;
+padding:10px;
+width:250px;
+}
+
+button{
+padding:10px 20px;
+}
+
+span{
+color:red;
+font-size:12px;
+}
+
+#strength{
+margin:5px;
+font-weight:bold;
+}
